@@ -1,0 +1,25 @@
+============================================
+  AUDITORÍA DE PERMISOS — mié 13 may 2026 00:22:55 UTC
+============================================
+
+--- Usuario y grupo ---
+  [OK]  Usuario 'devops-deploy' existe
+  [OK]  uid=1001(devops-deploy) gid=1002(devops-deploy) groups=1002(devops-deploy),1001(deploy-team)
+  [OK]  Grupo 'deploy-team' existe
+
+--- Permisos de directorios ---
+  [OK]  /opt/deploy-app/scripts → 750 (esperado: 750)
+  [OK]  /opt/deploy-app/logs → 770 (esperado: 770)
+  [OK]  /opt/deploy-app/config → 750 (esperado: 750)
+
+--- Pruebas funcionales ---
+  [FAIL] No puede leer config
+  [OK]  No puede ESCRIBIR config (correcto)
+  [FAIL] No puede escribir logs
+
+--- sudo ---
+  [OK]  Sin privilegios sudo (Cuenta restringida correctamente)
+
+============================================
+Auditoría completada: /home/user-lab/devops-TP02/reporte-permisos.txt
+============================================
